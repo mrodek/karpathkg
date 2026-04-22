@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "bdacf4c9f6275b8b",
+    "type": "split",
+    "children": [
+      {
+        "id": "53db1d96f58e442f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "911747b2b576b5cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/repo-centered-orchestration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "repo-centered-orchestration"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "016f05f9fa4255ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "7268d0efbd3b3bca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa9878aca0f02e28",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "abd06a0ec0f433c2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d04fdbf38466e3fe",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ceb5df13e5708492",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc5672ed701335a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07c97595d4d2442d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AI Orchestration Is a Maturity Decision.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for AI Orchestration Is a Maturity Decision"
+            }
+          },
+          {
+            "id": "4ace3026ee7c08cc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AI Orchestration Is a Maturity Decision.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from AI Orchestration Is a Maturity Decision"
+            }
+          },
+          {
+            "id": "ade6e02e8d8a8a22",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "75fbbda4734f068c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c62001b79f3507dc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AI Orchestration Is a Maturity Decision.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of AI Orchestration Is a Maturity Decision"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "911747b2b576b5cd",
+  "lastOpenFiles": [
+    "wiki/concepts/projection-layer-for-data-products.md",
+    "wiki/entities/mcp.md",
+    "wiki/concepts/enterprise-ai-platform-maturity.md",
+    "wiki/concepts/ticket-centric-coordination.md",
+    "wiki/sources/2026-04-12-bny-fde-role-description.md",
+    "draft_v2.md",
+    "manuscript_ch01_ch19.md",
+    "consolidated_manuscript_full.md",
+    "Editing The Need for Human in the Loop AI Driven Architecture.md",
+    "Editing Canonical AI-Ready Data Products Part 3 — One Product, Four Projections.md",
+    "AI Orchestration Is a Maturity Decision.md",
+    "Editing Canonical AI-Ready Data Products Part 2 — Ontology and the Stability of Meaning.md",
+    "Designing the Data Architecture for Agentic AI Systems.md",
+    "Designing AI Systems with Judgment When to Stay Deterministic and When to Go Agentic.md",
+    "Designing Enterprise Generative AI Platforms An Architectural Perspective.md",
+    "Designing Enterprise Generative AI Platforms An Architectural Perspective 1.md",
+    "From Pilots to Platform Operationalizing the Eight-Layer AI Architecture.md",
+    "Building an Enterprise AI Gateway Control, Routing, and Guardrails.md",
+    "From Jira to Agents Rethinking the Operating System of Software Delivery.md",
+    "Editing Canonical AI-Ready Data ProductsPart 1 — What is a Data Product Actually.md",
+    "inbox/Editing Canonical AI-Ready Data ProductsPart 1 — What is a Data Product Actually.md",
+    "inbox"
+  ]
+}

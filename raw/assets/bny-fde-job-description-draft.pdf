@@ -1,0 +1,386 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2843 >>
+stream
+BT
+/F1 11 Tf
+54 727 Td
+(BNY FORWARD DEPLOYED ENGINEER \(FDE\) - DRAFT JOB DESCRIPTION) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(ROLE TITLE) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Forward Deployed Engineer) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(LOCATION) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(New York City/Pittsburgh) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(ROLE SUMMARY) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(BNY is building a Forward Deployed Engineering capability to accelerate AI-first,) Tj
+0 -14 Td
+(production-grade solutions in a complex, highly regulated environment. The Forward) Tj
+0 -14 Td
+(Deployed Engineer operates at the last mile between platform capability and real) Tj
+0 -14 Td
+(business adoption.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(This role is for engineers who can move comfortably between discovery, architecture,) Tj
+0 -14 Td
+(delivery, and stakeholder engagement. You will embed with business and platform teams,) Tj
+0 -14 Td
+(shape ambiguous opportunities into deployable solutions, and help convert successful) Tj
+0 -14 Td
+(engagements into reusable assets, patterns, and platform improvements.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(The goal is not to build bespoke one-offs. The goal is to deliver measurable business) Tj
+0 -14 Td
+(value quickly while raising the baseline for future delivery across the firm.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(WHAT YOU WILL DO) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Embed with business, product, and platform stakeholders to clarify problems,) Tj
+0 -14 Td
+(  constraints, and success metrics.) Tj
+0 -14 Td
+(- Translate ambiguous opportunities into scoped, secure, production-ready delivery) Tj
+0 -14 Td
+(  plans.) Tj
+0 -14 Td
+(- Design, build, and harden AI-first solutions across data, APIs, services, and workflow) Tj
+0 -14 Td
+(  integrations.) Tj
+0 -14 Td
+(- Deliver lighthouse engagements that prove value in real operating contexts.) Tj
+0 -14 Td
+(- Default to reuse-first delivery by extending shared platforms, templates, modules, and) Tj
+0 -14 Td
+(  evaluation harnesses rather than creating avoidable one-offs.) Tj
+0 -14 Td
+(- Contribute reusable code, patterns, and reference architectures back into internal) Tj
+0 -14 Td
+(  repositories and platform backlogs.) Tj
+0 -14 Td
+(- Help define and evolve the FDE playbook, including discovery-to-production standards,) Tj
+0 -14 Td
+(  handoff criteria, and working norms.) Tj
+0 -14 Td
+(- Partner with control, architecture, security, and compliance stakeholders to ensure) Tj
+0 -14 Td
+(  solutions are secure-by-default and production-appropriate.) Tj
+0 -14 Td
+(- Establish and maintain observability, quality, and day-2 ownership expectations from) Tj
+0 -14 Td
+(  the start of an engagement.) Tj
+0 -14 Td
+(- Support transition and handoff into long-term owning teams so forward deployment) Tj
+0 -14 Td
+(  creates institutional capability rather than dependency.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(WHAT SUCCESS LOOKS LIKE) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Length 2582 >>
+stream
+BT
+/F1 11 Tf
+54 727 Td
+() Tj
+0 -14 Td
+(- Faster time-to-value for priority AI and platform initiatives.) Tj
+0 -14 Td
+(- Measurable lift in adoption of shared capabilities and platform patterns.) Tj
+0 -14 Td
+(- Reusable technical assets created from field delivery work.) Tj
+0 -14 Td
+(- Reduction in manual effort and operational friction for business partners.) Tj
+0 -14 Td
+(- Clear handoff into durable ownership without creating shadow teams.) Tj
+0 -14 Td
+(- Higher-quality platform feedback loops from real production use cases.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(WAYS OF WORKING) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Embedded, time-boxed engagements with clear entry and exit criteria.) Tj
+0 -14 Td
+(- High trust, high autonomy, high accountability.) Tj
+0 -14 Td
+(- Reuse-first and standardization-first rather than bespoke delivery by default.) Tj
+0 -14 Td
+(- Production over prototype theater.) Tj
+0 -14 Td
+(- Evidence-backed progress, with strong artifact discipline in code, tests, docs, and) Tj
+0 -14 Td
+(  runbooks.) Tj
+0 -14 Td
+(- Pragmatic collaboration across technical and non-technical stakeholders.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(CORE RESPONSIBILITIES) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(DISCOVERY AND DELIVERY) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Lead discovery with sponsors and operating teams to identify high-value, feasible) Tj
+0 -14 Td
+(  opportunities.) Tj
+0 -14 Td
+(- Rapidly prototype where useful, then harden solutions into secure, scalable) Tj
+0 -14 Td
+(  deployments.) Tj
+0 -14 Td
+(- Navigate the path from pilot to production in environments with real operational and) Tj
+0 -14 Td
+(  regulatory constraints.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(PLATFORM AND PATTERN BUILDING) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Identify patterns that should be standardized and promoted into core platform) Tj
+0 -14 Td
+(  capabilities.) Tj
+0 -14 Td
+(- Publish reusable assets such as templates, modules, architecture patterns, and) Tj
+0 -14 Td
+(  evaluation approaches.) Tj
+0 -14 Td
+(- Help convert local delivery learning into firm-wide engineering leverage.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(GOVERNANCE AND QUALITY) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Ensure secure-by-default patterns are used consistently.) Tj
+0 -14 Td
+(- Incorporate observability, testability, and operational readiness into every) Tj
+0 -14 Td
+(  engagement.) Tj
+0 -14 Td
+(- Work with architecture and control stakeholders to maintain strong delivery discipline) Tj
+0 -14 Td
+(  without unnecessary bureaucracy.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(HANDOFF AND INSTITUTIONALIZATION) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Define ownership boundaries clearly.) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 2780 >>
+stream
+BT
+/F1 11 Tf
+54 727 Td
+(- Prepare handoff packages and transition plans for long-term teams.) Tj
+0 -14 Td
+(- Avoid becoming a permanent rescue layer or bespoke build function.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(CANDIDATE PROFILE) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(We are looking for engineers who combine strong technical execution with product) Tj
+0 -14 Td
+(judgment, systems thinking, and stakeholder fluency.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(BASIC QUALIFICATIONS) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Bachelor's degree in Computer Science, Engineering, or a related field.) Tj
+0 -14 Td
+(- 5-7+ years of total experience, with strong software engineering foundations.) Tj
+0 -14 Td
+(- 2+ years in client-facing delivery, solutions engineering, product engineering, or) Tj
+0 -14 Td
+(  similar embedded delivery roles.) Tj
+0 -14 Td
+(- Hands-on experience building backend services, APIs, and production systems.) Tj
+0 -14 Td
+(- Experience working across architecture, data, and platform concerns rather than only) Tj
+0 -14 Td
+(  within a narrow layer.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(PREFERRED QUALIFICATIONS) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Experience delivering AI, data, or workflow-heavy solutions in regulated environments.) Tj
+0 -14 Td
+(- Strong systems-thinking and architecture judgment across services, data, and) Tj
+0 -14 Td
+(  infrastructure.) Tj
+0 -14 Td
+(- Comfort operating in ambiguity and driving discovery with senior stakeholders.) Tj
+0 -14 Td
+(- Experience balancing speed with governance, security, and operational rigor.) Tj
+0 -14 Td
+(- Familiarity with reusable platform patterns, internal developer platforms, or) Tj
+0 -14 Td
+(  productized infrastructure.) Tj
+0 -14 Td
+(- Experience with observability, evaluation, and day-2 production ownership practices.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(TECHNICAL SKILLS) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Strong software engineering skills in one or more of: Java, TypeScript/JavaScript,) Tj
+0 -14 Td
+(  Python.) Tj
+0 -14 Td
+(- Experience with APIs, service integration, and secure-by-default engineering) Tj
+0 -14 Td
+(  practices.) Tj
+0 -14 Td
+(- Ability to work across data, AI, workflow, and platform layers as needed.) Tj
+0 -14 Td
+(- Comfort using modern AI tooling pragmatically without confusing prototypes for) Tj
+0 -14 Td
+(  production systems.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(NON-TECHNICAL SKILLS) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(- Strong written and verbal communication across technical and non-technical audiences.) Tj
+0 -14 Td
+(- Clear product and stakeholder judgment.) Tj
+0 -14 Td
+(- Ability to lead without formal authority across matrixed environments.) Tj
+0 -14 Td
+(- Practical tradeoff thinking under real constraints.) Tj
+0 -14 Td
+(- Bias toward action with disciplined follow-through.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(WHAT THIS ROLE IS NOT) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Length 688 >>
+stream
+BT
+/F1 11 Tf
+54 727 Td
+() Tj
+0 -14 Td
+(- Not a bespoke app factory.) Tj
+0 -14 Td
+(- Not a pure architecture ivory-tower role.) Tj
+0 -14 Td
+(- Not a prototype-only innovation role.) Tj
+0 -14 Td
+(- Not a permanent ownership layer for everything it touches.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(WHY JOIN) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(This role offers a chance to shape a foundational delivery capability at the) Tj
+0 -14 Td
+(intersection of AI, platform engineering, and business transformation. You will help) Tj
+0 -14 Td
+(define how BNY turns high-potential opportunities into real, production-grade outcomes) Tj
+0 -14 Td
+(while building reusable patterns that scale across the organization.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Pages /Kids [7 0 R 8 0 R 9 0 R 10 0 R] /Count 4 >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000002980 00000 n 
+0000005614 00000 n 
+0000008446 00000 n 
+0000009185 00000 n 
+0000009261 00000 n 
+0000009387 00000 n 
+0000009513 00000 n 
+0000009639 00000 n 
+0000009766 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+9816
+%%EOF
